@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+
+    <title>Hotel booking confirmation page</title>
+
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- Sidebar starts -->
+
+        <aside class="sidebar">
+
+            <div class="side-top">
+                <div class="brand">
+                    <img class="logo" src="/assets/images/logo.svg" alt="logo">
+                </div>
+                <button id="ham-menu-btn" class="ham-menu-btn">
+                    <img id="ham-menu-icon" class="ham-menu-icon" src="/assets/images/icon-menu.svg"></img>
+                </button>
+            </div>
+
+            <hr class="side-top-hr">
+
+            <div id="side-bottom" class="side-bottom">
+
+                <!-- Guest navigation -->
+
+                <nav class="side-nav">
+                    <ul>
+                        <li class="active">
+                            <img class="bed" src="/assets/images/icon-bed.svg" alt="">
+                            <a href="">Your stay</a>
+                            <span class="cnt">1</span>
+                        </li>
+                        <li>
+                            <img class="house" src="/assets/images/icon-house.svg" alt="">
+                            <a href="">The house</a>
+                            <!-- <span class="cnt"></span> -->
+                        </li>
+                        <li>
+                            <img class="pin" src="/assets/images/icon-pin.svg" alt="">
+                            <a href="">Around town</a>
+                            <!-- <span class="cnt"></span> -->
+                        </li>
+                        <li>
+                            <img class="breakfast-outline" src="/assets/images/icon-breakfast-outline.svg" alt="">
+                            <a href="">Breakfast</a>
+                            <!-- <span class="cnt"></span> -->
+                        </li>
+                        <li>
+                            <img class="mail" src="/assets/images/icon-mail.svg" alt="">
+                            <a href="">Messages</a>
+                            <!-- <span class="cnt"></span> -->
+                        </li>
+                    </ul>
+                </nav>
+
+                <!-- Local weather -->
+
+                <div class="weather-card">
+                    <img class="weather-icon" src="/assets/images/icon-weather.svg" alt="">
+                    <div class="today">Today in Cassis</div>
+                    <div class="degree">27°</div>
+                    <div class="weather-desc">Sunny · light breeze</div>
+                </div>
+
+                <hr class="side-by-hr">
+
+                <div class="side-by">
+                    <div class="estd">Est. 1987</div>
+                    <div class="estd-name">Maison Soleil · 12 Rue des Oliviers · Cassis</div>
+                    <div class="reg">© 2026 Maison Soleil</div>
+                </div>
+            </div>
+
+        </aside>
+
+        <!-- Sidebar ends -->
+
+        <!-- Main content starts -->
+
+        <main class="main-body">
+            <div class="breadcrumbs">
+                <div class="booking">
+                    <p class="status">Booking · Confirmed</p>
+                    <div class="greet">Bienvenue, <span>Lucia.</span></div>
+                </div>
+
+                <div class="btn-grp">
+                    <button class="print">Print receipt</button>
+                    <button class="add-to">Add to calendar</button>
+                </div>
+            </div>
+
+            <!-- Booking cards start -->
+
+            <div class="booking-cards">
+
+                <!-- Receipt card -->
+
+                <div class="receipt-card">
+                    <div class="r-head">
+                        <div class="r-top-left">
+                            <div class="re-desc">Receipt</div>
+                            <div class="re-stay">Your stay</div>
+                        </div>
+                        <div class="r-top-right">
+                            <div class="re-no">№ MS-2026</div>
+                            <div class="re-serial">0421-AH</div>
+                        </div>
+                    </div>
+
+                    <div class="r-check">
+                        <div class="in">
+                            <div class="check-in">Check in</div>
+                            <div class="date-in">25 Apr</div>
+                            <div class="time-in">Saturday · 15:00</div>
+                        </div>
+                        <div class="out">
+                            <div class="check-out">Check out</div>
+                            <div class="date-out">29 Apr</div>
+                            <div class="time-out">Wednesday · 11:00</div>
+                        </div>
+                    </div>
+
+                    <div class="r-desc">
+                        <div class="bill-desc-grp">
+                            <span class="bill-desc">Room · La Garrigue · 4 nights</span>
+                            <span class="bill-amt">€ 620.00</span>
+                        </div>
+                        <div class="bill-desc-grp">
+                            <span class="bill-desc">Breakfast · 2 guests</span>
+                            <span class="bill-amt">€ 96.00</span>
+                        </div>
+                        <div class="bill-desc-grp">
+                            <span class="bill-desc">Tourist tax</span>
+                            <span class="bill-amt">€ 14.40</span>
+                        </div>
+                    </div>
+
+                    <div class="total-desc-grp">
+                        <div class="total">
+                            <span class="total-desc">Total paid</span>
+                            <span class="total-amt">€ 730.40</span>
+                        </div>
+                        <div class="barcode-grp">
+                            <span class="bar-desc">Paid · Wise · GBP</span>
+                            <img class="barcode" src="/assets/images/icon-barcode.svg"></img>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sun-part">
+                    <div class="sun-cont">
+                        <img class="sun" src="/assets/images/illustration-sun.svg" alt="sun">
+                    </div>
+                    <div class="sun-desc">
+                        <img class="sparkle" src="/assets/images/icon-sparkle.svg" alt="sparkle">
+                        <span class="fan">hover to fan</span>
+                        <img class="sparkle" src="/assets/images/icon-sparkle.svg" alt="sparkle">
+                    </div>
+                </div>
+
+                <div class="welcome-card">
+                    <div class="w-grp">
+                        <div class="w-text">Welcome card</div>
+                        <img class="w-sun" src="/assets/images/icon-sun.svg" alt="">
+                    </div>
+                    <div class="w-cont">
+                        <div class="w-note">A note from your host,</div>
+                        <div class="w-name">Margaux.</div>
+                        <p class="w-para">We're so glad you're coming. The shutters will be open, the lemonade cold, and
+                            the cat - Poivre - pretending not to
+                            notice you.
+                        </p>
+                    </div>
+                    <div class="w-down">
+                        <div class="w-room">Room</div>
+                        <div class="w-by">La Garrigue</div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Booking cards end -->
+
+            <div class="final-cards-grp">
+
+                <!-- Arrival -->
+
+                <div class="arrival-card">
+                    <div class="arr-top">
+                        <div class="arr-grp">
+                            <img class="key" src="/assets/images/icon-key.svg" alt="key">
+                            <span>Arrival</span>
+                        </div>
+                        <div class="a-crd-cnt">01</div>
+                    </div>
+                    <div class="arr-cont">
+                        <div class="arr-head">Check-in from 15:00</div>
+                        <div class="arr-date">Sat, 25 April</div>
+                        <div class="arr-para">
+                            Ring the brass bell by the blue door. If we're at the market, the key is in the terracotta
+                            pot by the olive tree.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Wifi -->
+
+                <div class="wifi-card">
+                    <div class="wi-top">
+                        <div class="wi-grp">
+                            <img class="wifi" src="/assets/images/icon-wifi.svg" alt="wifi">
+                            <span>Wifi</span>
+                        </div>
+                        <div class="w-crd-cnt">02</div>
+                    </div>
+                    <div class="wi-cont">
+                        <div class="wi-head">Le Soleil · Guest</div>
+                        <div class="wi-date">Password below</div>
+                        <div class="wi-para">
+                            <div class="net-box">
+                                <span class="net-text">Network</span>
+                                <span class="net-desc">Le Soleil · Guest</span>
+                            </div>
+                            <div class="pass-box">
+                                <span class="pass-text">Password</span>
+                                <span class="pass-desc">
+                                    soleil-2026
+                                    <button class="sm-cpy-btn">Copy</button>
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Breakfast -->
+
+                <div class="breakfast-card">
+                    <div class="brk-top">
+                        <div class="brk-grp">
+                            <img class="breakfast" src="/assets/images/icon-breakfast.svg" alt="breakfast">
+                            <span>Breakfast</span>
+                        </div>
+                        <div class="b-crd-cnt">03</div>
+                    </div>
+                    <div class="brk-cont">
+                        <div class="brk-head">Served 8 - 10:30</div>
+                        <div class="brk-date">On the terrace</div>
+                        <div class="brk-para">
+                            Fresh figs, Marseille honey, pain au levain, and espresso. Gluten-free
+                            option? Leave a note the night
+                            before.
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </main>
+    </div>
+
+    <!-- Main content ends -->
+
+    <script>
+        const btnElement = document.getElementById("ham-menu-btn");
+        const sdebarElement = document.getElementById("side-bottom");
+        const hamiconElement = document.getElementById("ham-menu-icon");
+
+        btnElement.addEventListener("click", () => {
+            sdebarElement.classList.toggle("active");
+
+            if (sdebarElement.classList.contains("active")) {
+                hamiconElement.src = "/assets/images/icon-close.svg";
+            } else {
+                hamiconElement.src = "/assets/images/icon-menu.svg";
+            }
+        });
+
+    </script>
+
+</body>
+
+</html>

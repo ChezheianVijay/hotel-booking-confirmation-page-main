@@ -1,0 +1,965 @@
+@import url('https://fonts.googleapis.com/css2?family=Alata&family=Bai+Jamjuree:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;1,200;1,300;1,400;1,500;1,600;1,700&family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Lexend+Deca:wght@100..900&family=Outfit:wght@100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Red+Hat+Display:ital,wght@0,300..900;1,300..900&family=Sora:wght@100..800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Alata&family=Bai+Jamjuree:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;1,200;1,300;1,400;1,500;1,600;1,700&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Lexend+Deca:wght@100..900&family=Outfit:wght@100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Red+Hat+Display:ital,wght@0,300..900;1,300..900&family=Sora:wght@100..800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Alata&family=Bai+Jamjuree:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;1,200;1,300;1,400;1,500;1,600;1,700&family=DM+Mono:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Lexend+Deca:wght@100..900&family=Outfit:wght@100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Red+Hat+Display:ital,wght@0,300..900;1,300..900&family=Sora:wght@100..800&display=swap');
+
+:root {
+    /* ## Neutral  */
+
+    --Neutral-900: hsl(33, 15%, 15%);
+    --Neutral-800: hsl(33, 22%, 20%);
+    --Neutral-700: hsl(32, 20%, 29%);
+    --Neutral-600: hsl(33, 17%, 41%);
+    --Neutral-400: hsl(36, 22%, 86%);
+    --Neutral-200: hsl(30, 24%, 93%);
+    --Neutral-100: hsl(35, 60%, 96%);
+    --Neutral-50: hsl(40, 60%, 98%);
+    --Neutral-0: hsl(0, 0%, 100%);
+
+    /* ## Sun */
+
+    --Sun-500: hsl(42, 83%, 58%);
+    --Sun-300: hsl(44, 84%, 75%);
+    --Sun-200: hsl(45, 100%, 74%);
+    --Sun-50: hsl(41, 100%, 93%);
+
+    /* ## Terracotta */
+
+    --Terracotta-700: hsl(15, 69%, 37%);
+    --Terracotta-600: hsl(15, 74%, 41%);
+    --Terracotta-500: hsl(18, 62%, 47%);
+    --Terracotta-400: hsl(22, 72%, 56%);
+
+    /* ## Blue */
+
+    --Blue-500: hsl(230, 49%, 56%);
+
+    /* ## Rose */
+
+    --Rose-500: hsl(340, 48%, 52%);
+
+    /* ## Fonts */
+
+    --font-family-fraunces: "Fraunces", serif;
+    --font-variation-settings-fraunces: "SOFT" 0, "WONK" 0;
+
+    --font-family-dmsans: "DM Sans", sans-serif;
+
+    --font-family-dmmono: "DM Mono", monospace;
+
+    /* --Family: [Fraunces](https://fonts.google.com/specimen/Fraunces)  - Weights: 400 (regular and italic) */
+    /* --Family: [DM Sans](https://fonts.google.com/specimen/DM+Sans) - Weights: 400, 500, 600 */
+    /* --Family: [DM Mono](https://fonts.google.com/specimen/DM+Mono) - Weights: 400, 500 */
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    background-color: var(--Neutral-200);
+    min-height: 100vh;
+    display: flex;
+}
+
+.sidebar {
+    padding: 10px 20px;
+    width: 275px;
+    border-right: 1.2px solid var(--Neutral-400);
+}
+
+.brand {
+    padding: 10px 0;
+}
+
+.ham-menu-btn {
+    display: none;
+}
+
+.side-top-hr {
+    border: none;
+    height: 1.5px;
+    background-color: var(--Neutral-400);
+    color: var(--Neutral-400);
+}
+
+.side-bottom {
+    margin-top: 15px;
+}
+
+ul {
+    list-style: none;
+}
+
+ul li {
+    display: flex;
+    align-items: center;
+    padding: 10px;
+    background-color: transparent;
+    margin-bottom: 10px;
+    border-radius: 10px;
+    transition: background-color 0.3s ease;
+}
+
+ul li:hover {
+    background-color: var(--Neutral-0);
+}
+
+.active {
+    background-color: var(--Neutral-0);
+}
+
+li img {
+    padding-right: 10px;
+}
+
+ul li a {
+    text-decoration: none;
+    padding-right: 80px;
+    color: var(--Neutral-600);
+    font-family: var(--font-family-dmsans);
+    font-weight: 500;
+}
+
+.cnt {
+    font-size: 10px;
+    background-color: var(--Terracotta-700);
+    color: var(--Neutral-0);
+    border-radius: 50%;
+    width: 20px;
+    height: 20px;
+    padding: 6px;
+}
+
+.weather-card {
+    background-color: var(--Sun-300);
+    margin-top: 100%;
+    position: relative;
+    border-radius: 18px;
+    padding: 10px 15px;
+    height: 100px;
+    overflow: hidden;
+}
+
+.weather-icon {
+    position: absolute;
+    top: -20px;
+    right: -15px;
+}
+
+.today {
+    text-transform: uppercase;
+    font-family: var(--font-family-dmmono);
+    font-size: 12px;
+    letter-spacing: 1px;
+    margin: 2px 0;
+    color: var(--Neutral-800);
+}
+
+.degree {
+    font-family: var(--font-family-fraunces);
+    font-size: 36px;
+    margin-bottom: 2px;
+    color: var(--Neutral-900);
+}
+
+.weather-desc {
+    font-family: var(--font-family-dmmono);
+    font-size: 12px;
+    color: var(--Neutral-800);
+}
+
+.side-by-hr {
+    border: 1px dashed;
+    color: var(--Neutral-400);
+    margin-top: 20px;
+}
+
+.side-by {
+    padding: 15px 0;
+}
+
+.estd {
+    text-transform: uppercase;
+    font-family: var(--font-family-dmmono);
+    font-size: 12px;
+    letter-spacing: 1px;
+    color: var(--Neutral-600);
+    margin-bottom: 8px;
+}
+
+.estd-name {
+    text-transform: uppercase;
+    font-family: var(--font-family-dmmono);
+    font-size: 12px;
+    letter-spacing: 1px;
+    color: var(--Neutral-600);
+    margin-bottom: 8px;
+    line-height: 1.6;
+}
+
+.reg {
+    text-transform: uppercase;
+    font-family: var(--font-family-dmmono);
+    font-size: 12px;
+    letter-spacing: 1px;
+    margin: 2px 0;
+    color: var(--Neutral-600);
+}
+
+.main-body {
+    padding: 30px 40px;
+    width: 1240px;
+}
+
+.breadcrumbs {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 30px;
+}
+
+.status {
+    text-transform: uppercase;
+    font-family: var(--font-family-dmmono);
+    font-size: 12px;
+    letter-spacing: 2px;
+    color: var(--Neutral-600);
+    margin-bottom: 8px;
+}
+
+.greet {
+    font-family: var(--font-family-fraunces);
+    font-size: 36px;
+    margin-bottom: 2px;
+    color: var(--Neutral-900);
+}
+
+.greet span {
+    color: var(--Terracotta-600);
+    font-style: italic;
+}
+
+.btn-grp {
+    display: flex;
+    gap: 15px;
+}
+
+.print {
+    color: var(--Neutral-600);
+    font-family: var(--font-family-dmsans);
+    font-weight: 500;
+    width: 135px;
+    font-size: 14px;
+    height: 45px;
+    border-radius: 25px;
+    background-color: var(--Neutral-0);
+    border: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.print:hover,
+.add-to:hover {
+    font-weight: 600;
+    border: 2px solid var(--Terracotta-600);
+}
+
+.add-to {
+    color: var(--Neutral-200);
+    font-family: var(--font-family-dmsans);
+    font-weight: 500;
+    width: 165px;
+    font-size: 14px;
+    height: 45px;
+    border-radius: 25px;
+    background-color: var(--Neutral-900);
+    border: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.booking-cards {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    height: auto;
+}
+
+.receipt-card {
+    width: 370px;
+    height: 380px;
+    padding: 20px;
+    background-color: var(--Neutral-100);
+    border-radius: 18px;
+    box-shadow: rgba(17, 12, 46, 0.15) 0px 48px 100px 0px;
+    transform: rotateZ(-6deg) translateX(90px);
+    z-index: 2;
+    transition: transform 0.3s ease;
+}
+
+.r-head {
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 10px;
+    border-bottom: 2px dotted var(--Neutral-400);
+}
+
+.re-desc {
+    text-transform: uppercase;
+    font-family: var(--font-family-dmmono);
+    font-size: 12px;
+    letter-spacing: 1px;
+    color: var(--Neutral-600);
+}
+
+.re-stay {
+    font-family: var(--font-family-fraunces);
+    font-size: 18px;
+    color: var(--Neutral-900);
+    font-weight: 500;
+}
+
+.re-no {
+    text-transform: uppercase;
+    font-family: var(--font-family-dmmono);
+    font-size: 12px;
+    letter-spacing: 1px;
+    color: var(--Neutral-600);
+}
+
+.re-serial {
+    text-transform: uppercase;
+    font-family: var(--font-family-dmmono);
+    font-size: 12px;
+    letter-spacing: 2px;
+    color: var(--Neutral-600);
+    text-align: right;
+}
+
+.r-check {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 20px 0;
+    border-bottom: 2px dotted var(--Neutral-400);
+}
+
+.in,
+.out {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+}
+
+.check-in,
+.check-out {
+    text-transform: uppercase;
+    font-family: var(--font-family-dmmono);
+    font-size: 12px;
+    letter-spacing: 1px;
+    color: var(--Neutral-600);
+}
+
+.date-in,
+.date-out {
+    font-family: var(--font-family-fraunces);
+    font-size: 36px;
+    color: var(--Neutral-900);
+    font-weight: 500;
+}
+
+.time-in,
+.time-out {
+    font-family: var(--font-family-dmmono);
+    font-size: 12px;
+    color: var(--Neutral-800);
+    font-weight: 500;
+}
+
+.r-desc {
+    padding: 15px 0;
+    border-bottom: 1px solid var(--Neutral-600);
+}
+
+.bill-desc-grp {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 5px;
+}
+
+.bill-desc {
+    font-family: var(--font-family-dmmono);
+    font-size: 12px;
+    color: var(--Neutral-800);
+    /* color: var(--Neutral-700); */
+    font-weight: 500;
+}
+
+.bill-amt {
+    font-family: var(--font-family-dmmono);
+    font-size: 12px;
+    color: var(--Neutral-800);
+    /* color: var(--Neutral-700); */
+    font-weight: 500;
+}
+
+.total-desc-grp {
+    padding: 15px 0;
+}
+
+.total {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 10px;
+}
+
+.total-desc {
+    text-transform: uppercase;
+    font-family: var(--font-family-dmmono);
+    font-size: 12px;
+    letter-spacing: 1px;
+    color: var(--Neutral-600);
+}
+
+.total-amt {
+    font-family: var(--font-family-fraunces);
+    font-size: 20px;
+    color: var(--Neutral-900);
+    font-weight: 500;
+}
+
+.barcode-grp {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.bar-desc {
+    text-transform: uppercase;
+    font-family: var(--font-family-dmmono);
+    font-size: 12px;
+    letter-spacing: 1px;
+    color: var(--Neutral-600);
+}
+
+.welcome-card {
+    width: 370px;
+    height: 380px;
+    padding: 20px;
+    border-radius: 18px;
+    box-shadow: rgba(17, 12, 46, 0.15) 0px 48px 100px 0px;
+    background: radial-gradient(circle at top right, var(--Terracotta-400) 0%, var(--Terracotta-600) 70%);
+    transform: rotateZ(6deg) translateX(-90px);
+    z-index: 4;
+    transition: transform 0.3s ease;
+}
+
+.w-grp {
+    display: flex;
+    justify-content: space-between;
+    padding-top: 10px;
+    border-top: 2px dotted var(--Neutral-400);
+    margin-bottom: 30px;
+}
+
+.w-text {
+    text-transform: uppercase;
+    font-family: var(--font-family-dmmono);
+    font-size: 12px;
+    letter-spacing: 1px;
+    color: var(--Neutral-400);
+}
+
+.w-cont {
+    margin-bottom: 35px;
+}
+
+.w-note {
+    font-family: var(--font-family-fraunces);
+    color: var(--Sun-300);
+    font-style: italic;
+    font-size: 24px;
+}
+
+.w-name {
+    font-family: var(--font-family-fraunces);
+    color: var(--Neutral-200);
+    font-style: italic;
+    font-size: 40px;
+    margin-bottom: 18px;
+}
+
+.w-para {
+    font-family: var(--font-family-dmsans);
+    margin-right: 45px;
+    color: var(--Neutral-200);
+}
+
+.w-room {
+    text-transform: uppercase;
+    font-family: var(--font-family-dmmono);
+    font-size: 12px;
+    letter-spacing: 1px;
+    color: var(--Neutral-400);
+}
+
+.w-by {
+    font-family: var(--font-family-fraunces);
+    font-size: 24px;
+    color: var(--Neutral-200);
+}
+
+.sun-part {
+    padding-top: 115px;
+}
+
+.sun-desc {
+    text-align: center;
+    padding-top: 100px;
+}
+
+.fan {
+    text-transform: uppercase;
+    font-family: var(--font-family-dmmono);
+    font-size: 12px;
+    letter-spacing: 1px;
+    color: var(--Neutral-600);
+}
+
+.booking-cards:has(.sun-desc:hover) .receipt-card {
+    transform: rotateZ(6deg) translateX(0px);
+}
+
+.booking-cards:has(.sun-desc:hover) .welcome-card {
+    transform: rotateZ(-6deg) translateX(0px);
+}
+
+.final-cards-grp {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    margin-top: 50px;
+}
+
+.arrival-card,
+.wifi-card,
+.breakfast-card {
+    width: 350px;
+    padding: 15px;
+    height: 235px;
+    background-color: var(--Neutral-100);
+    border-radius: 18px;
+    box-shadow: rgba(17, 12, 46, 0.15) 0px 48px 100px 0px;
+}
+
+.arr-top,
+.wi-top,
+.brk-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 15px;
+}
+
+.arr-grp,
+.wi-grp,
+.brk-grp {
+    text-transform: uppercase;
+    font-family: var(--font-family-dmmono);
+    font-size: 16px;
+    letter-spacing: 1px;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.key,
+.wifi,
+.breakfast {
+    height: 40px;
+    border-radius: 10px;
+}
+
+.key {
+    background-color: var(--Terracotta-600);
+}
+
+.wifi {
+    background-color: var(--Blue-500);
+}
+
+.wi-grp,
+.w-crd-cnt {
+    color: var(--Blue-500);
+}
+
+.breakfast {
+    background-color: var(--Rose-500);
+}
+
+.brk-grp,
+.b-crd-cnt {
+    color: var(--Rose-500);
+}
+
+.arr-grp,
+.a-crd-cnt {
+    color: var(--Terracotta-600);
+}
+
+.a-crd-cnt,
+.w-crd-cnt,
+.b-crd-cnt {
+    font-family: var(--font-family-fraunces);
+    font-size: 24px;
+}
+
+.arr-head,
+.wi-head,
+.brk-head {
+    font-family: var(--font-family-fraunces);
+    font-size: 24px;
+    margin-bottom: 5px;
+}
+
+.arr-date,
+.wi-date,
+.brk-date {
+    font-family: var(--font-family-dmsans);
+    color: var(--Neutral-600);
+    margin-bottom: 10px;
+    font-size: 14px;
+}
+
+.arr-para,
+.brk-para {
+    font-family: var(--font-family-dmsans);
+    color: var(--Neutral-700);
+}
+
+.net-box {
+    background-color: var(--Neutral-200);
+    height: 35px;
+    padding: 0 15px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+.net-text {
+    text-transform: uppercase;
+    font-family: var(--font-family-dmmono);
+    font-size: 12px;
+    letter-spacing: 1px;
+    color: var(--Neutral-600);
+}
+
+.net-desc {
+    font-family: var(--font-family-dmmono);
+    font-size: 12px;
+    color: var(--Neutral-900);
+    letter-spacing: -0.2px;
+    font-weight: 500;
+}
+
+.pass-box {
+    background-color: var(--Neutral-200);
+    height: 35px;
+    padding: 0 15px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-radius: 10px;
+    margin-bottom: 5px;
+}
+
+.pass-text {
+    text-transform: uppercase;
+    font-family: var(--font-family-dmmono);
+    font-size: 12px;
+    letter-spacing: 1px;
+    color: var(--Neutral-600);
+}
+
+.pass-desc {
+    font-family: var(--font-family-dmmono);
+    font-size: 12px;
+    color: var(--Neutral-900);
+    letter-spacing: -0.2px;
+    font-weight: 500;
+}
+
+.sm-cpy-btn {
+    font-family: var(--font-family-dmmono);
+    font-size: 12px;
+    width: 45px;
+    border-radius: 8px;
+    height: 20px;
+    border: 1px solid var(--Neutral-600);
+    background-color: var(--Neutral-50);
+    transition: all 0.2s ease;
+}
+
+.sm-cpy-btn:hover {
+    font-weight: 500;
+    border: 2px solid var(--Terracotta-600);
+}
+
+@media(max-width:426px) {
+    .container {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        padding: 10px 15px;
+        width: 320px;
+        border-right: none;
+        position: relative;
+    }
+
+    .side-top {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    .ham-menu-btn {
+        display: block;
+        background-color: transparent;
+        border: none;
+    }
+
+    .side-bottom {
+        display: none;
+        transition: all 0.3s ease;
+    }
+
+    .main-body {
+        padding: 15px;
+        width: 320px;
+    }
+
+    .breadcrumbs {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .btn-grp {
+        gap: 10px;
+    }
+
+    .print {
+        width: 120px;
+    }
+
+    .print,
+    .add-to {
+        height: 40px;
+    }
+
+    .add-to {
+        width: 150px;
+    }
+
+    .booking-cards {
+        flex-direction: column;
+        gap: 45px;
+    }
+
+    .receipt-card {
+        width: 280px;
+        height: 330px;
+        transform: rotateZ(3deg) translateY(0px);
+    }
+
+    .sun-part {
+        display: none;
+    }
+
+    .welcome-card {
+        width: 280px;
+        height: 330px;
+        transform: rotateZ(-3deg) translateY(0px);
+    }
+
+    .re-desc,
+    .re-no,
+    .re-serial,
+    .check-in,
+    .time-in,
+    .bill-amt,
+    .total-desc,
+    .bar-desc,
+    .check-out,
+    .time-out,
+    .w-text,
+    .w-room,
+    .net-desc,
+    .pass-desc {
+        font-size: 10px;
+    }
+
+    .total-amt {
+        font-size: 12px;
+    }
+
+    .re-stay {
+        font-size: 16px;
+    }
+
+    .date-in,
+    .date-out {
+        font-size: 30px;
+    }
+
+    .r-desc,
+    .total-desc-grp {
+        padding: 10px 0;
+    }
+
+    .bill-desc {
+        font-size: 10px;
+        letter-spacing: -0.5px;
+    }
+
+    .total {
+        margin-bottom: 5px;
+    }
+
+    .barcode {
+        height: 20px;
+    }
+
+    .w-grp {
+        margin-bottom: 15px;
+        padding-top: 15px;
+    }
+
+    .w-by {
+        font-size: 20px;
+    }
+
+    .w-sun {
+        height: 36px;
+    }
+
+    .w-cont {
+        margin-bottom: 30px;
+    }
+
+    .w-note {
+        font-size: 20px;
+    }
+
+    .w-name {
+        font-size: 30px;
+        margin-bottom: 10px;
+    }
+
+    .w-para {
+        font-size: 12px;
+        margin-right: 24px;
+    }
+
+    .final-cards-grp {
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    .arrival-card,
+    .wifi-card,
+    .breakfast-card {
+        width: 290px;
+        height: 190px;
+    }
+
+    .arr-top,
+    .wi-top,
+    .brk-top {
+        margin-bottom: 10px;
+    }
+
+    .arr-grp,
+    .wi-grp,
+    .brk-grp {
+        font-size: 14px;
+    }
+
+    .key,
+    .wifi,
+    .breakfast {
+        height: 30px;
+    }
+
+    .a-crd-cnt,
+    .w-crd-cnt,
+    .b-crd-cnt {
+        font-size: 20px;
+    }
+
+    .arr-head,
+    .wi-head,
+    .brk-head {
+        font-size: 20px;
+    }
+
+    .arr-para,
+    .brk-para {
+        font-size: 14px;
+    }
+
+    .net-box,
+    .pass-box {
+        height: 30px;
+        margin-bottom: 5px;
+    }
+
+    .net-text,
+    .pass-text {
+        font-size: 10px;
+        letter-spacing: 1.5px;
+    }
+
+    .sm-cpy-btn {
+        font-size: 10px;
+        width: 40px;
+        height: 18px;
+    }
+
+    .side-bottom.active {
+        display: block;
+        position: absolute;
+        z-index: 12;
+        background-color: var(--Neutral-200);
+        left: 0;
+        width: 320px;
+        padding: 0 15px;
+    }
+
+    .weather-card {
+        padding: 15px;
+    }
+
+    .today {
+        font-size: 10px;
+    }
+
+    .degree {
+        font-size: 32px;
+    }
+
+    .weather-desc,
+    .estd,
+    .estd-name,
+    .reg {
+        font-size: 10px;
+    }
+}
